@@ -154,7 +154,11 @@ For this end-to-end analytics project, I used SQL to investigate sales, profitab
 The goal wasn't to build another dashboard. The goal was to uncover business insights that could influence real decisions.
 
 
-<img width="1080" height="559" alt="Screenshot 2026-12-01 094907" src="https://github.com/user-attachments/assets/8f1f4d07-60a6-4eaf-b8d4-13e912b510ce" />
+https://github.com/user-attachments/assets/22255bfe-6f00-40ef-8e7d-2c8038318138
 
-https://universityoflagos-my.sharepoint.com/:u:/g/personal/160903064_live_unilag_edu_ng/IQCJnRyyxXjVTbBK6_zKb-IDAf57LR8VmJa7cnN7bFLY37o?e=1oVaHr
+
+
+
+
+
 
